@@ -47,7 +47,7 @@ I'm a passionate dev **Specializing in Building Scalable AI Solutions** with exp
 
 ## 📊 GitHub Stats
 
-![Rana's GitHub stats](https://github-readme-stats.vercel.app/api?username=vivekkushalch&show_icons=true&theme=radical&count_private=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=vivekkushalch&show_icons=true&theme=radical&count_private=true)
 
 ![github-visits](https://komarev.com/ghpvc/?username=vivekkushalch) ![GitHub Org's stars](https://img.shields.io/github/stars/vivekkushalch?style=)
 
