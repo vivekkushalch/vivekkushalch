@@ -1,54 +1,70 @@
-<!-- My Profile README -->
-<p align="center">
-<h1 align="center">Hi <img src="https://i.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.webp" width="40">, I'm Vivek Kushal Chakraborty</h1>
-<h3 align="center">AI & ML | ❤️ Code | FullStack Dev</h3>
+<!-- Reading the raw file? Respect. The banner is drawn in Python, no design tools. -->
 
-## 🙋🏻 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Vivek Kushal Chakraborty. Building scalable AI agents and the full-stack products around them.">
+</picture>
 
-I'm a passionate dev **Specializing in Building Scalable AI Solutions** with experience in Full Stack Development and Cybersecurity. Always learning & solving real world problem with code. I am open for collaboration & new opportunities!
+### About me
 
-#### 🌟 Core Interests
+I build AI agents and the full-stack products around them. Open to collaboration and new opportunities.
 
-| ![LangChain](https://go-skill-icons.vercel.app/api/icons?i=langchain) | ![Next.js](https://go-skill-icons.vercel.app/api/icons?i=nextjs) | ![Postman](https://go-skill-icons.vercel.app/api/icons?i=postman) |
-| :-------------------------------------------------------------------: | :--------------------------------------------------------------: | :---------------------------------------------------------------: |
-|                       **AI & Machine Learning**                       |                    **FullStack Development**                     |                         **Cybersecurity**                         |
+<table>
+  <tr>
+    <td align="center" width="200"><img src="https://cdn.simpleicons.org/langchain" width="28" height="28" alt="LangChain" title="LangChain"><br><b>AI Agents</b></td>
+    <td align="center" width="200"><img src="https://cdn.simpleicons.org/nextdotjs/_/e6edf3" width="28" height="28" alt="Next.js" title="Next.js"><br><b>Full-stack Development</b></td>
+    <td align="center" width="200"><img src="https://cdn.simpleicons.org/vercel/_/e6edf3" width="28" height="28" alt="Vercel" title="Vercel"><br><b>Product</b></td>
+  </tr>
+</table>
 
-#### 🚀 Quick Highlights
+- 💡 Currently building **scalable AI agents**
+- 🚀 Shipping **real-world products**
+- 🤝 Open to **collaboration** and **new roles**
 
-- 🌱 I’m currently learning **Machine Learning**
-- 💡 Currently building **Scalable AI Agents**
-- 🤝 Constantly pushing boundaries, learning & building **Real-world Products**
+### Tech stack
 
-## Tech Stack
+<table>
+  <tr>
+    <td><sub><b>Languages</b></sub></td>
+    <td><img src="https://cdn.simpleicons.org/python" width="20" height="20" alt="Python" title="Python">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/typescript" width="20" height="20" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/javascript" width="20" height="20" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/html5" width="20" height="20" alt="HTML" title="HTML">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/css" width="20" height="20" alt="CSS" title="CSS">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gnubash" width="20" height="20" alt="Bash" title="Bash">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/openjdk/_/e6edf3" width="20" height="20" alt="Java" title="Java">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/c" width="20" height="20" alt="C" title="C"></td>
+  </tr>
+  <tr>
+    <td><sub><b>AI</b></sub></td>
+    <td><img src="https://cdn.simpleicons.org/langchain" width="20" height="20" alt="LangChain" title="LangChain">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/crewai" width="20" height="20" alt="CrewAI" title="CrewAI">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/tensorflow" width="20" height="20" alt="TensorFlow" title="TensorFlow">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/opencv" width="20" height="20" alt="OpenCV" title="OpenCV"></td>
+  </tr>
+  <tr>
+    <td><sub><b>Frameworks</b></sub></td>
+    <td><img src="https://cdn.simpleicons.org/nextdotjs/_/e6edf3" width="20" height="20" alt="Next.js" title="Next.js">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/react" width="20" height="20" alt="React" title="React">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nodedotjs" width="20" height="20" alt="Node.js" title="Node.js">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/express/_/e6edf3" width="20" height="20" alt="Express" title="Express">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/fastapi" width="20" height="20" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/flask" width="20" height="20" alt="Flask" title="Flask">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/django/_/e6edf3" width="20" height="20" alt="Django" title="Django">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/tailwindcss" width="20" height="20" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/socketdotio/_/e6edf3" width="20" height="20" alt="Socket.IO" title="Socket.IO">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/threedotjs/_/e6edf3" width="20" height="20" alt="Three.js" title="Three.js">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/selenium" width="20" height="20" alt="Selenium" title="Selenium"></td>
+  </tr>
+  <tr>
+    <td><sub><b>Databases</b></sub></td>
+    <td><img src="https://cdn.simpleicons.org/postgresql" width="20" height="20" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/mysql" width="20" height="20" alt="MySQL" title="MySQL">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/sqlite/_/e6edf3" width="20" height="20" alt="SQLite" title="SQLite">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/mongodb" width="20" height="20" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/redis" width="20" height="20" alt="Redis" title="Redis">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/supabase" width="20" height="20" alt="Supabase" title="Supabase"></td>
+  </tr>
+  <tr>
+    <td><sub><b>DevOps</b></sub></td>
+    <td><img src="https://cdn.simpleicons.org/docker" width="20" height="20" alt="Docker" title="Docker">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/githubactions" width="20" height="20" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nginx" width="20" height="20" alt="Nginx" title="Nginx">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/cloudflare" width="20" height="20" alt="Cloudflare" title="Cloudflare">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/vercel/_/e6edf3" width="20" height="20" alt="Vercel" title="Vercel">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/render/_/e6edf3" width="20" height="20" alt="Render" title="Render"></td>
+  </tr>
+  <tr>
+    <td><sub><b>Tools</b></sub></td>
+    <td><img src="https://cdn.simpleicons.org/git" width="20" height="20" alt="Git" title="Git">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/npm" width="20" height="20" alt="npm" title="npm">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/vite" width="20" height="20" alt="Vite" title="Vite">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/postman" width="20" height="20" alt="Postman" title="Postman">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/sentry/_/e6edf3" width="20" height="20" alt="Sentry" title="Sentry">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/linux" width="20" height="20" alt="Linux" title="Linux">&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/figma" width="20" height="20" alt="Figma" title="Figma"></td>
+  </tr>
+</table>
 
-#### Languages
+### GitHub stats
 
-![My Skills](https://skillicons.dev/icons?i=python,js,ts,html,css,bash,java,c&perline=50)
+<img src="https://github-readme-stats.vercel.app/api?username=vivekkushalch&show_icons=true&count_private=true&custom_title=git%20log%20--stat&hide_border=true&bg_color=00000000&title_color=3b82f6&icon_color=3b82f6&ring_color=3b82f6&text_color=8b949e&disable_animations=true" width="49%" align="top" alt="GitHub stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekkushalch&layout=compact&langs_count=6&card_width=467&custom_title=ls%20~/languages&hide_border=true&bg_color=00000000&title_color=3b82f6&text_color=8b949e&disable_animations=true" width="49%" align="top" alt="Top languages">
 
-#### AI & Machine Learning
+<img src="https://komarev.com/ghpvc/?username=vivekkushalch&style=flat-square&color=3b82f6&label=profile+views" alt="Profile views"> <img src="https://img.shields.io/github/stars/vivekkushalch?style=flat-square&color=3b82f6&label=stars" alt="GitHub stars">
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=langchain,pinecone,crewai,opencv,pandas,sklearn,tensorflow,matplotlib,seaborn,scikit-learn&perline=50)
+<p align="center"><i>"Code was invented to build human-centric solutions.<br>Everything else is a side effect."</i></p>
 
-#### Libraries & Frameworks
+<details>
+<summary>👀</summary>
+<br>
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,express,tailwind,nodejs,fastapi,socketio,flask,django,threejs,selenium&perline=12)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivekkushalch/vivekkushalch/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/vivekkushalch/vivekkushalch/output/snake-light.svg" width="100%" alt="A blue snake eating my contribution graph">
+</picture>
 
-#### Databases
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=pinecone,mysql,sqlite,postgresql,mongodb,redis,supabase&perline=12)
-
-#### DevOps
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=docker,githubactions,nginx,cloudflare,vercel,render,&perline=12)
-
-### Tools
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=npm,git,vite,git,postman,sentry,linux,wsl,figma)
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=vivekkushalch&show_icons=true&theme=radical&count_private=true)
-
-![github-visits](https://komarev.com/ghpvc/?username=vivekkushalch) ![GitHub Org's stars](https://img.shields.io/github/stars/vivekkushalch?style=)
-
-> _"Code was invented to build Human centric solutions"_
+</details>
