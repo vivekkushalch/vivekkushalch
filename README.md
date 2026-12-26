@@ -48,7 +48,7 @@ I build AI agents and the full-stack products around them, and I still get way t
 ### Open source
 
 <!-- OSS:START -->
-Merged into [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp/pulls?q=is%3Apr+author%3Avivekkushalch) <sub>★ 29.1k</sub> · [runkids/skillshare](https://github.com/runkids/skillshare/pulls?q=is%3Apr+author%3Avivekkushalch) <sub>★ 3.8k</sub> · [Lumos-Labs-HQ/flash](https://github.com/Lumos-Labs-HQ/flash/pulls?q=is%3Apr+author%3Avivekkushalch) <sub>★ 35</sub> · [all 11 PRs →](https://github.com/search?q=is%3Apr+author%3Avivekkushalch+is%3Amerged+-user%3Avivekkushalch&type=pullrequests)
+Merged into [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp/pulls?q=is%3Apr+author%3Avivekkushalch) <sub>★ 29.1k</sub> · [runkids/skillshare](https://github.com/runkids/skillshare/pulls?q=is%3Apr+author%3Avivekkushalch) <sub>★ 3.9k</sub> · [Lumos-Labs-HQ/flash](https://github.com/Lumos-Labs-HQ/flash/pulls?q=is%3Apr+author%3Avivekkushalch) <sub>★ 35</sub> · [all 11 PRs →](https://github.com/search?q=is%3Apr+author%3Avivekkushalch+is%3Amerged+-user%3Avivekkushalch&type=pullrequests)
 <!-- OSS:END -->
 
 
